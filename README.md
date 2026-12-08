@@ -1,8 +1,13 @@
+> [!CAUTION]
+> **This is the legacy CometChat Flutter UI Kit (v4, last release 4.5.13). It is no longer maintained.**
+>
+> Try our new Flutter UI Kit: **[cometchat/cometchat-uikit-flutter](https://github.com/cometchat/cometchat-uikit-flutter)** · [Documentation](https://www.cometchat.com/docs/ui-kit/flutter/overview) · [Upgrade guide](https://www.cometchat.com/docs/ui-kit/flutter/v5/upgrading-from-v4)
+
 <p align="center">
   <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
 </p>
 
-# CometChat Flutter Chat UIKit
+# CometChat Flutter Chat UIKit (Legacy)
 The <a href="https://pub.dev/packages/cometchat_chat_uikit"><strong>CometChat Chat UIKit</strong></a> provides a pre-built user interface kit that developers can use to quickly integrate a reliable & fully-featured chat experience into an existing or a new app. <br/>
 
 ### Prerequisites
